@@ -1,0 +1,219 @@
+/* Import styles from style.css */
+@import url('style.css');
+
+/* Hero Section */
+.hero {
+    background-image: ('bk.png');
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: relative;
+    justify-content: space-around;
+    padding: 20px;
+   /* background: linear-gradient(to right, #000, #222); */
+    color: #fff;
+}
+.hero-content h1 {
+    font-size: 2.5rem;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    margin-top: 10px;
+}
+.download-buttons .btn1 {
+    background-color: #f39c12;
+    color: #fff;
+    padding: 10px 20px;
+    text-decoration: none;
+    font-size: 16px;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.download-buttons .btn1:hover {
+    background-color: #e67e22;
+}
+.download-buttons img {
+    width: 150px;
+    margin: 10px;
+    transition: transform 0.3s;
+}
+
+.download-buttons img:hover {
+    transform: scale(1.1);
+}
+
+/* QR Code Section */
+.qr-section {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.qr-section img {
+    width: 250px;
+}
+
+/* Features Section */
+.features {
+    text-align: center;
+    background: #121212;
+    color: white;
+    padding: 50px 20px;
+}
+
+.feature-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.feature {
+    background: #1f1f1f;
+    padding: 20px;
+    border-radius: 10px;
+    width: 250px;
+    text-align: center;
+}
+
+.feature img {
+    width: 80px;
+    margin-bottom: 10px;
+}
+
+.feature h3 {
+    color: #facc15;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .feature-container {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+  .footer {
+        background-color: #1f1f1f;
+        padding: 60px 0;
+        color: #aaa;
+    }
+    
+    .footer .container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 20px;
+    }
+    
+    .footer-content {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: 40px;
+        flex-wrap: wrap;
+    }
+    
+    .footer-left {
+        flex: 1;
+        max-width: 300px;
+    }
+    
+    .footer-logo {
+        font-size: 36px;
+        font-weight: bold;
+        color: #f39c12;
+        margin-bottom: 15px;
+    }
+    
+    .footer-description {
+        font-size: 16px;
+        color: #aaa;
+    }
+    
+    .footer-links {
+        flex: 1;
+        max-width: 300px;
+    }
+    
+    .footer-links h4 {
+        font-size: 20px;
+        color: #fff;
+        margin-bottom: 15px;
+    }
+    
+    .footer-links ul {
+        list-style-type: none;
+    }
+    
+    .footer-links ul li {
+        margin-bottom: 10px;
+    }
+    
+    .footer-links ul li a {
+        color: #aaa;
+        text-decoration: none;
+        transition: color 0.3s ease;
+    }
+    
+    .footer-links ul li a:hover {
+        color: #f39c12;
+    }
+    
+    .footer-social {
+        flex: 1;
+        max-width: 300px;
+    }
+    
+    .footer-social h4 {
+        font-size: 20px;
+        color: #fff;
+        margin-bottom: 15px;
+    }
+    
+    .social-icons {
+        display: flex;
+        gap: 20px;
+    }
+    
+    .social-icon img {
+        width: 30px;
+        height: 30px;
+        transition: transform 0.3s ease;
+    }
+    
+    .social-icon:hover img {
+        transform: scale(1.1);
+    }
+    
+    .footer-bottom {
+        text-align: center;
+        margin-top: 40px;
+    }
+    
+    .footer-bottom p {
+        font-size: 14px;
+        color: #aaa;
+    }
+    /* Responsive Design */
+    
+    @media (max-width: 768px) {
+        .footer-content {
+            flex-direction: column;
+            align-items: center;
+        }
+        .footer-left,
+        .footer-links,
+        .footer-social {
+            max-width: 100%;
+            text-align: center;
+        }
+    }
